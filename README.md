@@ -28,8 +28,8 @@ Os resultados por vídeo estão em `resultados/tabela_video_a_video.csv`.
 
 - Linux (testado em Ubuntu 24.04), Python 3.12.
 - GPU NVIDIA com pelo menos 6 GB de memória e CUDA 12.x (testado numa RTX 3060 portátil, driver 570).
-- Cerca de 60 GB livres em disco: conjunto de dados (~40 GB), pesos dos modelos (~10 GB, dos quais 7 GB do
-  Qwen2.5-VL-3B) e resultados.
+- Cerca de 60 GB livres em disco: conjunto de dados (~31 GB, sem o challenge), pesos da baseline (~9 GB), Qwen2.5-VL-3B (~7 GB)
+  e resultados.
 - Conta no Hugging Face não é necessária. O Qwen2.5-VL-3B-Instruct é público.
 
 Um vídeo de 30 segundos demora cerca de 22 minutos na GPU indicada.
