@@ -321,7 +321,7 @@ class TrackletsJNRv2(DetectionLevelModule):
     collate_fn = default_collate
 
     def __init__(self, batch_size, device,
-                 pose_weights="/home/joao/soccernet/weights/yolo26m-pose.pt",
+                 pose_weights="yolo26m-pose.pt",
                  pose_conf=0.25,
                  pad_x=0.55, pad_y_top=0.10, roi_height_frac=0.90,
                  qwen_model_path="Qwen/Qwen2.5-VL-3B-Instruct",

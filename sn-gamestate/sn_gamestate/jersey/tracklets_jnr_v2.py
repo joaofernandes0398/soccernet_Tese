@@ -1213,9 +1213,7 @@ def run_pipeline(
     if not pose_weights_path.is_absolute():
         # Procurar em locais conhecidos
         candidates = [
-            Path("/home/joao/soccernet/weights") / pose_weights,
-            Path("/home/joao/soccernet/sn-gamestate") / pose_weights,
-            Path("/home/joao/soccernet") / pose_weights,
+            Path.cwd() / "weights" / pose_weights,
             pose_weights_path,
         ]
         for c in candidates:

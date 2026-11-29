@@ -41,8 +41,8 @@ experiment_name: "sn-gamestate"
 
 # Path definitions
 home_dir: "${oc.env:HOME}"
-data_dir: "/home/joao/soccernet/data"
-model_dir: "/home/joao/soccernet/pretrained_models"
+data_dir: "${project_dir}/data"
+model_dir: "${project_dir}/pretrained_models"
 
 # Machine configuration
 # Evita OOM por fragmentação de VRAM quando Qwen + nbjw_calib coexistem

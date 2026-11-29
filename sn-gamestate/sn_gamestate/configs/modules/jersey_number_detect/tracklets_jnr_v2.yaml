@@ -2,7 +2,7 @@ _target_: sn_gamestate.jersey.tracklets_jnr_v2_module.TrackletsJNRv2
 batch_size: 32
 
 # ── Pose (YOLO) ──────────────────────────────────────────────────────────────
-pose_weights: /home/joao/soccernet/weights/yolo26m-pose.pt
+pose_weights: yolo26m-pose.pt   # descarregado automaticamente pelo Ultralytics
 pose_conf: 0.25
 
 # ── ROI das costas ────────────────────────────────────────────────────────────

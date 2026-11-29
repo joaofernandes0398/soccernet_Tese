@@ -4,7 +4,7 @@ chamada (solo), até 5 crops mais nítidos, como o módulo faz. As janelas recon
 'qwen*' (os que foram enviados), por ordem de frame, de 6 em 6 — é assim que o módulo as forma.
 Saída: <ensaio>/releitura/<vídeo>.jsonl  (retoma se interrompido). Uso: releitura_conf.py <ensaio> <vídeos...>"""
 import sys, os, re, json, glob, math, time
-sys.path.insert(0, "/home/joao/soccernet/sn-gamestate")
+sys.path.insert(0, str(__import__("pathlib").Path(__file__).resolve().parents[2]))
 import cv2, numpy as np, torch
 from sn_gamestate.jersey.tracklets_jnr_v2 import _load_qwen_model, _clean_qwen_output
 MODEL="Qwen/Qwen2.5-VL-3B-Instruct"; EXP=sys.argv[1]; VIDS=sys.argv[2:]

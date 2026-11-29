@@ -143,9 +143,7 @@ threadpoolctl==3.6.0
 tifffile==2026.3.3
 timm==1.0.29
 tokenizers==0.21.4
-torch==2.6.0+cu124
 torchmetrics==1.9.0
-torchvision==0.21.0+cu124
 tqdm==4.70.0
 transformers==4.51.3
 triton==3.2.0
@@ -165,3 +163,7 @@ xxhash==4.0.1
 yacs==0.1.8
 yarl==1.24.5
 yt-dlp==2026.8.19
+clip @ git+https://github.com/ultralytics/CLIP.git@a13192f8cb767260d7dfd98c843b0716593169e7
+poseval @ git+https://github.com/TrackingLaboratory/poseval@0df5b1d1653e9f4dfb64f3a8a5f36375792e5d21
+prtreid @ git+https://github.com/VlSomers/prtreid@30617a75967e84d5d516959c4b84cbeea6f56493
+torchreid @ git+https://github.com/VlSomers/bpbreid@a2dc4304284784d8b2c061764512f0698aa38c21
