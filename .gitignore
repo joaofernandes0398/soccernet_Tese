@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+*.pt
+*.pth
+*.pth.tar
+*.pklz
+*.mp4
+outputs/
+data/
+pretrained_models/
+venv*/
