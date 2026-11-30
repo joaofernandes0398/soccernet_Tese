@@ -1,8 +1,7 @@
 """Categorias do número por deteção (Tabela 4.3 da dissertação), a partir das predições do GS-HOTA
 (<pasta>/SoccerNetGS-<split>/tracklab/SNGS-*.json). Cada deteção de jogador emparelha com a caixa anotada de maior
 IoU no mesmo frame (IoU >= 0.30, anotação com papel de jogador) e cai numa de cinco categorias.
-Uso: SNGS_DATA=<pasta SoccerNetGS> python categorias_numero.py <pasta_preds> [player|any] [iou]
-Uso: categorias_preds.py <pasta_preds> [papel_anotacao: player|any] [iou]"""
+Uso: SNGS_DATA=<pasta SoccerNetGS> python categorias_numero.py <pasta_preds> [player|any] [iou]"""
 import sys, json, glob, os
 import numpy as np
 from collections import Counter, defaultdict
