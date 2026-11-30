@@ -102,8 +102,8 @@ Cada execução grava em `outputs/` os resultados, o estado do *tracker* (`.pklz
 **Baseline.** Os módulos da equipa e do lado foram reescritos nos mesmos ficheiros, por isso a baseline não se corre
 a partir deste repositório. Corre-se a partir do repositório oficial
 [SoccerNet/sn-gamestate](https://github.com/SoccerNet/sn-gamestate), instalado num ambiente à parte, com
-`tracklab -cn soccernet`. A configuração por omissão da baseline calibra a câmara em lotes de oito *frames*, o
-que a prejudica (Secção 4.3.1). Para a comparar nas mesmas condições, acrescentar `modules.calibration.batch_size=1`.
+`tracklab -cn soccernet`. A comparação da dissertação usa a configuração oficial da baseline, que calibra a câmara *frame* a *frame*
+(`modules.calibration.batch_size=1`). Um lote maior aplica a mesma homografia a vários *frames* e prejudica-a (Secção 4.3.1).
 
 ## 4. Decisão final do número pela confiança
 
@@ -138,7 +138,7 @@ os scripts de `avaliacao/` juntam os resultados dos dois sistemas na tabela víd
 |---|---|
 | `sn-gamestate/` | *Pipeline* com os módulos alterados e a configuração do sistema proposto (`soccernet_final.yaml`) |
 | `tracklab/` | *Framework* TrackLab, com as correções para Python 3.12 |
-| `avaliacao/` | Decisão final pela confiança, exatidão por *tracklet* e tabela vídeo a vídeo |
+| `avaliacao/` | Decisão final pela confiança, categorias do número por deteção (Tabela 4.3), exatidão por *tracklet* e tabela vídeo a vídeo |
 | `ensaio_modelos/` | Comparação de seis modelos de leitura nos mesmos recortes de 20 vídeos (Secção 4.1.4) |
 | `equipa_auditoria/` | Ensaios do agrupamento e verificação da anotação do lado (Secções 4.2.2 e 4.2.4) |
 | `calibracao_baseline/` | Correção da calibração da *baseline*, uma homografia por *frame* (Secção 4.3.1) |
